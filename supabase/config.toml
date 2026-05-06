@@ -1,0 +1,4 @@
+project_id = ""
+
+[functions.pagou-webhook]
+verify_jwt = false
